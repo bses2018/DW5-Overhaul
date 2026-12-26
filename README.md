@@ -1,6 +1,6 @@
 # Dynasty Warriors 5 Ultimate Definitive Edition Overhaul
 
-An unofficial, free fan project for the PC version of **Dynasty Warriors 5 Special** (Shin Sangokumusou 4 Special, Taiwan release). It turns your own copy into an English, modern version of the game.
+An unofficial, free fan project for the PC version of **Dynasty Warriors 5 Special** (Shin Sangokumusou 4 Special, Taiwan release) based off the deprecated, abandonware version of the game. It turns your own copy into an English, modern version of the game.
 
 **Status: first beta.** [Download it on the Releases page](../../releases).
 
