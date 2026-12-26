@@ -1,0 +1,521 @@
+# English for the program's own strings that have no table on the US disc.
+# address <tab> text.  \n = new line, ~ = the game's control code.
+# @FILE#number = take the sentence with this SHA-1 (its first 12 digits) from the player's US Xtreme Legends disc.
+656ea8	Return to Windows?
+656ec0	There is not enough free space on the hard disk to save the game.
+656eec	The game will now start. You will not be able to save your progress.
+656f20	Stop checking the save data and start the game?
+656f50	Please do not turn off the power.
+656f64	The game cannot be saved in this state. Start anyway?
+656f90	This loads the saved game. Anything you have not saved will be lost.\nLoad now?
+656fe4	Overwrite this file?
+656ff0	Create a new file?
+657000	The save data is damaged. It cannot be saved to.
+65702c	The save data is damaged. It cannot be loaded.\nPress Enter.
+657068	Game loaded.
+65707c	Game saved.
+657090	The game could not be loaded.
+6570a4	The game could not be saved.
+6570b8	Loading the game.
+6570cc	Saving the game.
+6570e0	Loading was cancelled.
+6570f0	Saving was cancelled.
+657100	There is no save data.
+657110	There is save data.
+657120	There is not enough free space.
+657130	Not used
+657138	Checking the save data.
+65714c	\n\nThe reference rasterizer will be used.
+657164	\n\nDynasty Warriors 5 Special will now close.
+657180	The program has run into an error.\nPlease update your graphics driver.
+6571ac	Not enough video memory.
+6571c0	Not enough memory.
+6571d0	Warning: the picture may not be displayed.\nThe graphics driver on this computer may have limited features.\n
+657228	Direct3D objects could not be created.\nPlease check that your graphics driver is installed correctly.
+657270	Direct3D could not be started.\nPlease check that your graphics driver is installed correctly.
+6572b0	A required sound could not be loaded.\nPlease check your sound settings.
+6572e0	Your graphics card lacks features that Dynasty Warriors 5 Special needs.\nPlease check that it meets the system requirements.\n
+657350	Your graphics card cannot show a window with the current display settings.\nPlease check that it meets the system requirements.\n
+6573b8	Your graphics card cannot run the game in a window.\nPlease check that it meets the system requirements.\n
+657410	Your graphics card lacks features that\nDynasty Warriors 5 Special needs.
+657454	No Direct3D graphics card was found.
+657480	Dynasty Warriors 5 Special cannot start with the current desktop settings.\nSet the desktop to 16-bit or 32-bit colour,\nthen start the game again.
+6574f8	No suitable Direct3D driver was found.\nPlease check that your graphics driver is installed correctly.
+657550	Direct3D could not be used.\nPlease check that the latest version of DirectX is installed.
+6575a0	A data file is missing. Please run the installer again and choose Repair.
+6575e4	Dynasty Warriors 5 Special Setup
+657600	This cannot be changed\nwhile Shader is set to Low.
+657630	Your system does not allow\nthis setting to be changed.
+657650	 seconds until the old settings return.
+65766c	Keep these settings?
+657680	%s is already using this controller.
+65769c	The controller could not be set up automatically.\nPlease set it up by hand.
+6576c4	The controller was set up automatically.
+6576dc	Set up the controller automatically?
+6576fc	That button or key is already used for "%s".
+657730	Right Win
+65773c	Left Win
+6577c0	Right Alt
+6577f4	Right Ctrl
+657800	Num Enter
+657820	Muhenkan
+657828	Henkan
+657840	Kana
+6579e0	Left Alt
+6579fc	Right Shift
+657a38	Left Shift
+657a70	Left Ctrl
+657b04	None
+657b08	Axis 
+657b0c	Button 
+657b14	Dynasty Warriors 5 Special
+658510	%d min
+658518	No Limit
+658548	@OVL_01.BIN#856b9b58ed01
+6585a0	Unlimited
+6585c4	Save your current progress?
+6585ec	Interim saves left: ~C1%01d~R\n
+659210	@OVL_01.BIN#6a2840420c0c
+659244	Return to the main menu?
+659260	Quit without making an interim save?
+659290	@OVL_01.BIN#7b1d83208a16
+6592b8	@OVL_01.BIN#67921afc6861
+6596a4	@OVL_02.BIN#799a898404a9
+6596e0	@OVL_02.BIN#6d4b43769d0b
+6596fc	@OVL_02.BIN#ab1f87a0b030
+659730	@OVL_02.BIN#1c9140a47acb
+659740	@OVL_02.BIN#59f46b0587ce
+659750	@OVL_02.BIN#7aee4400c409
+659764	@OVL_02.BIN#7476c1c74963
+6597a4	You have not saved yet.\nQuit anyway?
+6597c8	Save the game?
+65adfc	@OVL_02.BIN#82b381bcdf70
+660d1c	Pause
+660d24	Bodyguard Orders
+660d34	Musou Rage
+660d40	Switch Map
+660d4c	Show Names / Life
+660d5c	Bow
+660d68	Guard
+660d70	Jump
+660d78	Musou Attack
+660d88	Charge Attack
+660d94	Normal Attack
+660da0	Back
+660da4	Forward
+660da8	Right
+660df8	Normal
+660e00	Many
+660e04	Maximum
+660e54	Bilinear
+660e60	Trilinear
+660e6c	Anisotropic
+660e7c	On
+660e80	Custom
+660e88	Low
+660e8c	Medium
+6611d8	Opening - Xtreme Legends
+661208	Opening - Officers
+661224	Opening - Three Kingdoms
+661254	Xtreme Mode Ending
+661278	Battle Record Ending
+661290	Stronghold 3
+6612a0	Stronghold 2
+6612b4	Rival 2
+6612cc	Losing Ground 2
+6612e0	Assault 3
+6612f8	Assault 2
+661308	March 2
+661320	Wu Zhang Plains - Shu 2
+66133c	Wu Zhang Plains - Wei 2
+661368	Siege of He Fei Castle - Wei 2
+661390	Yi Ling - Shu 2
+6613ac	Yi Ling - Wu 1
+6613cc	He Fei - Wu 2
+6613e8	Chi Bi - Wu 1
+66140c	Chang Ban - Shu 1
+661430	Hu Lao Gate 3
+66145c	Hu Lao Gate 2
+66147c	Yellow Turban Rebellion 1
+6614a4	Shop
+6614bc	Prepare to March
+6614e4	Legend Mode Intro
+661508	Scene - Ladies
+66152c	Scene - Destiny
+661540	Scene - Merriment
+661560	Scene - Strategy
+661584	Scene - Valor
+661598	Scene - Honesty
+6615d4	Selection Screen
+6615f4	Results
+66161c	Information Screen
+661638	Briefing
+661650	Encyclopedia
+661660	Story Title
+66167c	Defeat - Leader
+661694	Defeat - Death
+6616b0	Victory
+6616c8	Leader
+6616e4	Stronghold
+661700	Rival
+661718	Hanging by a Thread
+661730	Losing Ground
+661744	Overwhelming Force
+661758	The Upper Hand
+66176c	Fierce Battle
+6617a8	March
+6617c0	Land of the Nanman
+6617ec	Lu Bu, Peerless Among Men
+6618bc	Chi Bi - Pursuit
+6618e0	Chi Bi - In Flames
+661c78	%3d AD
+661c80	%s Story
+661c88	%s vs %s
+661c9c	Difficulty
+662314	@OVL_01.BIN#eb5d2eb51ce0
+662334	@OVL_01.BIN#fa959c28b5f4
+662374	@OVL_01.BIN#01ae233c340a
+6623a8	@OVL_01.BIN#9e6cd94ce010
+6623e8	@OVL_01.BIN#a425768e7dfb
+66242c	@OVL_01.BIN#826e06b65ad2
+66247c	General
+6624b0	@OVL_01.BIN#efae3fc58f04
+6624cc	@OVL_01.BIN#c81e35afe53e
+6624d8	@OVL_01.BIN#6b7875dc1bcd
+6624f0	@OVL_01.BIN#0d4933e42cee
+662504	@OVL_01.BIN#51e598c444df
+662514	@OVL_01.BIN#eaacd02311db
+662524	@OVL_01.BIN#6ab22af4436d
+662534	Recruit %s
+662554	@OVL_01.BIN#52149946baa0
+662570	@OVL_01.BIN#7910753d51eb
+662580	@OVL_01.BIN#7f34fbcd61b6
+662598	@OVL_01.BIN#ed8f25b69a20
+6625f8	@OVL_01.BIN#133a36f89af8
+664588	No Ability
+664594	No Effect
+6645a0	Heavy
+6645a4	Medium
+6645ac	Light
+664a44	True Musou
+664a4c	Musou
+664a54	Sun King
+664a5c	Moon King
+664a64	Ice King
+664a6c	Fire King
+664a74	War King
+664a7c	Sun General
+664a84	Moon General
+664a8c	Ice General
+664a94	Fire General
+664a9c	Fierce General
+664aa4	Asura
+664aac	Master
+664ab4	Veteran
+664abc	Cadet General
+664ac8	Major General
+664ad0	Awes the East
+664adc	Awes the South
+664ae8	Awes the West
+664af4	Awes the North
+664b00	Hunts Rebels
+664b0c	Breaks the Foe
+664b18	Shining Might
+664b24	Shining Wisdom
+664b30	Spreads Awe
+664b3c	Spreads Might
+664b48	Rouses Awe
+664b54	Rouses Might
+664b60	Inspires Awe
+664b6c	Inspires Might
+664b78	Establishes Awe
+664b84	Establishes Might
+664b90	Conquers the Foe
+664b9c	Guards the Army
+664ba8	Calms the Frontier
+664bb4	Upholds the State
+664bc0	Left General
+664bc8	Right General
+664bd0	Vanguard General
+664bd8	Rear General
+664be0	Pacifies the East
+664bec	Pacifies the South
+664bf8	Pacifies the West
+664c04	Pacifies the North
+664c10	Secures the East
+664c1c	Secures the South
+664c28	Secures the West
+664c34	Secures the North
+664c40	Guards the East
+664c4c	Guards the South
+664c58	Guards the West
+664c64	Guards the North
+664c70	Conquers the East
+664c7c	Conquers the South
+664c88	Conquers the West
+664c94	Conquers the North
+664ca0	Agile Cavalry Gen.
+664cac	Chariot Gen.
+664cb8	Guards General
+664cc0	Grand General
+664cc8	Lord of Heaven
+664cd4	Broken Halberd
+664cdc	Sharp Spear
+# --- movie dialogue, last line of a scene first ---
+65dc24	Still, someone will surely come one day to carry on the virtue of Liu Bei.
+65dc54	Even at the end of the chaos, will no age of peace appear...?
+65dc7c	Yes... Shu is everyone's hope. Let us protect it together.
+65dcac	No, let us go on. I... I must gain the strength to protect those I want to protect!
+65dce8	Lord Liu Shan, would you like to rest a little? You look very tired.
+65dd20	Please watch over us, Father. I swear on this peach blossom that Shu shall unite the land!
+65dd5c	Father... We will make your great dream come true...
+65dd8c	Whoa... Spare me this kind of contest...
+65ddac	Come on. How about a fight?
+65ddc4	Yeah. Until I knock you flat, it feels like I have left something undone...
+65de00	What? You still can't forget what happened to your old man?
+65de24	I, Pang De, will go on carving my path with these twin halberds.
+65de48	So be it. I can only move forward with my might on the battlefield.
+65de68	Pang De, lend your might to my plans for now.
+65de90	The key to the land, Jing Province, is as good as ours. Now only Wu and Shu remain.
+65dec8	Heh... If it is a world I shall never see, then do as you please with it.
+65def8	I do not understand what you mean, my lord...
+65df14	We fought hard for this land. Let us build a world where the people need not weep.
+65df54	This peace may one day fall into chaos again, or be stolen away...
+65df88	Let us walk together until our time is done, my lord Zhuge Liang.
+65dfb4	Thank you, Yue Ying. I am blessed to have you at my side.
+65dfe0	Wisdom and valor, husband and wife... All things under heaven come in pairs...
+65e014	In this age of chaos I have learned one thing.
+65e030	...Good wine...
+65e044	...Then...
+65e054	Compete with me! You beat me with a blade, but I won't lose at drinking!
+65e08c	Zhou Tai, the land is ours. Why do you still drink as if you were in mourning?
+65e0b8	Heaven and earth and all mankind, may you prosper forever!
+65e0d8	Use your hands to sow the earth, and to hold your families.
+65e100	Yes, the chaos is over at last. Everyone, lay down your weapons and live for the land!
+65e134	You are right. Then from now on I shall sing for you every day, Xiao Qiao.
+65e15c	From now on we can spend every day smiling!
+65e184	The fighting is over, right, Lord Zhou Yu?
+65e19c	Lord Sun Ce, let us both keep doing our best together from now on.
+65e1c8	I meant you.
+65e1d4	How beautiful...
+65e1e0	Look...
+65e1e8	Hey... thanks. I only made it this far because you were with me.
+65e218	War is exciting enough, but this is still the best!
+65e238	Because this is home for my wife and me, the great king!
+65e258	We will never hand this land over to outsiders.
+65e278	You are here, and this land is here. That is all the kingdom I need.
+65e2a4	No need, my dear. We don't want any of that stuff from the north.
+65e2cc	Husband, how about we go and attack those people who attacked us?
+65e2fc	Using my wits for this kind of thing is not bad at all.
+65e31c	Oops!
+65e324	Master Pang Tong, about the work on the western farmland...
+65e34c	The land is united, and that's a fine thing. Though a bit too much blood was spilled.
+65e37c	I... go now... For Shu...
+65e39c	I... not needed... anymore...
+65e3b4	Wei... defeated... Chaos... over...
+65e3d8	Come on, our battle for the land starts now! Let's go with everything we've got!
+65e410	Ahh... Heh heh, sorry. I guess I got a little lazy after we won.
+65e440	That's right! Then tonight we drink until we drop!
+65e464	Huang Gai, the wine of Wu should not taste this gloomy, should it?
+65e494	Lord Sun Quan has finally fulfilled the dream of three generations of the Sun family...
+65e4c4	My late lord, Lord Sun Ce...
+65e4d8	Heh... It is not so bad to speak one's heart now and then.
+65e504	When did you learn to speak so sweetly...? It is not like you.
+65e538	Zhen Ji... I would not mind giving you this land.
+65e558	Even in this new age, I, Zhang He, shall adorn it in splendor!
+65e58c	Everyone! Let us turn this supreme joy into a beautiful dance!
+65e5b8	Zhuge Liang, the threat to our land, is dead. The realm lies before us.
+65e5e8	Master the way of war! Master a might that can shatter this age of chaos!
+65e614	For the sake of peace, I must sharpen my skills even further!
+65e63c	My skill has not yet reached its peak, and still the chaos goes on...
+65e664	Age of the Yellow Heaven, last forever!
+65e680	The land is one under our faith. There will never be conflict again.
+65e6b8	Ohh... This wind and this earth are filled with the faith of our brethren...
+65e6f0	...Prime Minister, I will always protect this land we worked so hard to unite...
+65e728	Hey! Gan Ning of the Bells is here!
+65e744	Hey! This is what I like best!
+65e760	So the land is ours... Sounds nice, but it sure is boring...
+65e79c	Let's go! We will win the land for Wu with our wits and our courage!
+65e7c8	Enjoy yourselves until my plans swallow the land whole. Heh... heh ha ha ha...!
+65e808	For now, enjoy your moment of glory.
+65e828	Until that day comes... I, Zhang Liao, will never give way!
+65e854	But when I am sure of my own might, this age of chaos will surely end too.
+65e88c	Not yet... My art of war has not yet found its true form.
+65e8b0	Those small fry I shot down are probably crying in the bushes somewhere.
+65e8e4	If I, Xiahou Yuan, didn't have my archery...
+65e904	Even now that the wars are over, you do not neglect your archery, General.
+65e930	Yo! Want to go hunting with me?
+65e94c	It's time for an old soldier to leave the stage...
+65e960	I have done all I had to do.
+65e970	Let the young ones finish the rest...
+65e994	Hmm, so we won at Wu Zhang Plains too... Then the fate of the land is decided.
+65e9cc	Here comes Ma Chao!
+65e9dc	What moves me to fight now is not revenge... It is the flame of justice!
+65ea10	Wu has fallen. Only you of Wei are left!
+65ea34	Let my family, the Yuan, create a new age!
+65ea54	Now that we have left the chaos behind, the powerless Han is no longer needed!
+65ea80	No one else can have riches and glory like this. Ah ha ha ha ha!
+65eab8	Ha ha ha! The wealth, the fame and the women of this land are all mine!
+65eae8	Come, a new age starts now. Let us create a world our descendants can be proud of!
+65eb28	Father, Brother, please look. I have finally won the land for Wu.
+65eb58	The tiger of this age must run across the battlefields of his time.
+65eb84	A new age needs the passion of the young.
+65eba0	Our Wu has won the land at last... Sun Quan, I leave the rest to you.
+65ebd0	Please watch over this new age too.
+65ebec	Guan Yu... Zhang Fei... Our dream has finally come true...
+65ec18	My lord Liu Bei... I... I have decided to live on for your sake as well.
+65ec4c	Why did we... Why were we... born into an age of chaos...?
+65ec7c	My might... Next it goes to the ends of the earth and the ends of the sea.
+65ecb0	Boring. The warriors of this land are all too dull for me.
+65ecd8	People change in order to move forward. So I shall reform the shape of this land!
+65ed0c	My conquest is complete! But the battle of Cao Cao starts only now.
+65ed38	There was only ever one heaven. How sad that men tried to divide it.
+65ed6c	The land is finally one... No...
+65ed88	Rest well, Lord Lu Bu.
+65eda0	Well done, Lord Lu Bu.
+65edb8	Farewell, my might.
+65edc8	Our fight is over. I doubt the day will come when I swing these twin rods again.
+65ee04	Lord Sun Ce... Please look. This is the new world we swore to create together.
+65ee40	Wu's heaven, beyond the hero of chaos and the three kingdoms, may you last forever!
+65ee78	No, forget I said that.
+65ee88	The world of men... Nothing under heaven lasts. One day this glory, too, will...
+65eec4	Watch, Sun Ce... I will send the wind of the new age up to the sky where you are.
+65ef00	A new age starts now. Right, Zhou Yu?
+65ef28	I'm gonna grow lots of tasty food in the fields. You just wait!
+65ef54	Lord Xu Zhu! Please help us with this big rock!
+65ef74	Lord Cao Cao... Dian Wei... I... I don't wanna fight no more...
+65efa0	As long as I, Dian Wei, am here, no one will lay a finger on my lord!
+65efd8	Waaaaaah!
+65efec	Cao Cao... My age of chaos is over...
+65f008	If only you had not been in this world, the chaos might have ended long ago.
+65f038	Guan Yu... You were too strong. No, I should say your influence was too great.
+65f06c	Come on! I, Zhang Fei of Yan, will fight until this age of chaos is over!
+65f098	Heh, you make even me want to get serious.
+65f0b4	Let us go! The honor of Guan Yu shall pierce this age of chaos!
+65f0dc	Yes. With our might we will bring about our brother Liu Bei's world of virtue.
+65f108	Brother! From the look of it, the land will soon be ours!
+65f134	Father's... Lord Liu Bei's great dream, let us make it come true!
+65f168	It is all right. To you, Zhao Yun, I will always be little A-Dou.
+65f198	A-Dou... Forgive me. Lord Liu Shan.
+65f1b0	Then, just like this time, please knock three times on the door of the land, my lord.
+65f1e4	And then, if we unite the other two parts of heaven...
+65f208	Divide heaven... into three!?
+65f220	First, divide the land into three. One part will be yours, my lord.
+65f244	I understand. You have visited me three times, my lord. I humbly accept.
+65f278	Let us go, Guan Yu, Zhang Fei! From here we three brothers ride as one through this chaos!
+65f2bc	Yes. May our dream blossom across the land like these peach flowers.
+65f2ec	With peach blossoms for a dish, let us drink this cup to our oath! Right, brother?
+65f320	There are two heroes, but only one will rule: I, Cao Cao. Prepare yourself, Liu Bei!
+65f364	Heh. Then ask me who it is that I mean...
+65f38c	No, I have no great might and no gift for strategy, so I do not know at all...
+65f3bc	Liu Bei, there are now two heroes in this land. Do you know who they are?
+65f3ec	Let us go... Now is the time to make heaven one again.
+65f410	Prime Minister!
+65f418	I was the one who spoke of three kingdoms... But the road was longer and steeper than I foresaw.
+65f464	The final battle is near. Here at Wu Zhang Plains we will end our war with Wei.
+65f49c	...Everyone, renew your resolve! We must win this battle, whatever it takes!
+65f4d4	When Shu falls, the land is settled, and the age of chaos comes to its end.
+65f508	But this too will soon be over. When Zhuge Liang's life ends, Shu cannot hold out.
+65f544	They speak of virtue, yet they keep invading us... They are beyond help.
+65f578	It is all right. I will protect you, Lord Liu Shan.
+65f594	No... I must fight. This is the Shu that my father... and everyone protected together.
+65f5d4	Xing Cai! Even so, there is no need for you to go to battle!
+65f600	Let us go! Three generations of the Sun dreamed of this land. Today it comes true!
+65f62c	I will bring together this heaven that Master Zhuge Liang divided!
+65f658	...Out of my way...
+65f668	Let's go! Prepare to land!
+65f67c	Yes.
+65f680	In this battle we will crush this giant castle and destroy Wei!
+65f6a4	It is like a relic of the age of chaos...
+65f6bc	Even in death he means to stand against Wu?
+65f6dc	That Cao Cao... He left us a troublesome castle.
+65f704	I am myself. And as myself I will take hold of this heaven.
+65f730	I do not follow Cao Cao.
+65f740	Wrong.
+65f748	If we win here, Wu is finished. We carry on your late father's will, and the land...
+65f788	I, Liu Bei... will destroy Wu to avenge my brother!
+65f7b0	What do I care for honor or the land! You could never understand this grief!
+65f7e0	Once Wei is defeated, Wu will come to us by itself. Please think again, my lord.
+65f814	You must not, my lord! Our enemy is Wei. There is no honor in attacking Wu now!
+65f850	All troops, prepare for war at once!
+65f868	Bring me my sword!
+65f878	What...? My brother is...
+65f88c	During the attack on Fan Castle, Wu's army suddenly appeared, and Lord Guan Yu...
+65f8bc	The flame in your hearts, I, Lu Xun, will carry it on!
+65f8e0	Lord Zhou Yu... Lord Lu Meng...
+65f8fc	Lu Xun, you can do it. You must win the land for Wu!
+65f92c	Lu Xun, it is young talents like you who will create the future of Wu.
+65f958	Guan Yu... I fear even you will not get through this...
+65f984	Hmph. So Wu wants to fight at our side? They must be terrified of Guan Yu.
+65f9bc	Won't all that baggage be too heavy and sink the ships?
+65f9dc	Yeah! Leave it to me!
+65f9f0	Gan Ning, your navy is the key. We are counting on you.
+65fa18	But as for our own land, we must take He Fei first to stop Wei from moving south.
+65fa5c	Attack Wei, just as Shu wants... Why should we do what they want...?
+65fa88	Don't be so hasty, Ling Tong. This battle helps our army too.
+65fab0	I, Zhang Liao, will meet the enemy with the essence of might!
+65fad4	Numbers do not decide a war. Guan Du and Chi Bi both proved that.
+65fb0c	The difference in numbers is too great. Meeting them head on would be dangerous!
+65fb44	Wu's great army keeps moving north. It will soon reach us here at He Fei!
+65fb74	Now! On this river we stake our future!
+65fb9c	Make the plan I have given you succeed, so that we may break Cao Cao's great army.
+65fbd0	This battle is like walking on thin ice...
+65fbe8	As you command.
+65fbf0	Hmm. We will defeat Yuan Shao at Guan Du. Guan Yu, you are coming too.
+65fc20	Hmph. Then isn't it time we moved out, Cao Cao?
+65fc40	What a presence, Xiahou Dun. I truly thought you were about to cut Guan Yu down.
+65fc74	Whoever stands in my way will die!
+65fc98	Boring. By gathering together they only prove that they are trash.
+65fcc4	Lord Lu Bu, is our might enough to break that army?
+65fcec	That army... is led by great wisdom and valor.
+65fd14	Watch us, Father... We will win the land for the Sun family!
+65fd44	Zhou Yu... Our time has come at last. Let's shake things up!
+65fd70	Sun Quan... You may be more fit to rule than I am...
+65fda0	Everyone, follow me! Let us take back the capital and the honor of the Han from Dong Zhuo!
+65fde4	He holds the emperor, yet he throws his realm into chaos. How disrespectful! How disloyal!
+65fe24	Sun Ce, Sun Quan, Shang Xiang. Let's go! We tigers of Jiang Dong will swallow this chaos!
+65fe64	Yes. From here on it is an age of chaos, an age in which the brave can take everything.
+65fe98	Yes, it is fast... And the age, too... has begun to move...
+65fec0	Brother, the current of this river...
+65fed8	Let us go! I will seize this land in its age of chaos with my own two hands!
+65ff08	So this will be an age of war... It seems the time has come to raise my might.
+65ff38	Has the world fallen this far into chaos...?
+# --- Edit Mode and Destiny Mode (their strings are Japanese in the program) ---
+659404	\n~C2%s~R obtained.
+6593c4	~C2%s~R obtained. It cannot be upgraded and is discarded.
+6593a4	~C2%s~R\nobtained: ~C1%d~R
+659378	You cannot carry any more ~C2%s~R. It is discarded.
+659344	~C2%s~R can now be used in Edit Mode.
+659314	~C2%s~R can already be used in Edit Mode.
+65b224	@OVL_02.BIN#accfc405cb68
+65b21c	@OVL_02.BIN#6801548a26fe
+65b214	@OVL_02.BIN#d70593e58e01
+65b20c	@OVL_02.BIN#5b617bc29aeb
+65b204	@OVL_02.BIN#7930bf9fc20b
+65b1fc	@OVL_02.BIN#6d9784cc6feb
+65b1f4	@OVL_02.BIN#c3f873fa5729
+65b1ec	@OVL_02.BIN#a3f5ca2d238a
+65b230	@OVL_02.BIN#808d7dca8a74
+65b3c4	@OVL_02.BIN#7476c1c74963
+65b384	@OVL_02.BIN#1530a014dcb9
+65b35c	@OVL_02.BIN#a91f663d6053
+65b334	@OVL_02.BIN#6d4b43769d0b
+65b30c	@OVL_02.BIN#da58c533ee8d
+65b2c0	@OVL_02.BIN#799a898404a9
+65b290	@OVL_02.BIN#9eb45973b0f7
+65ffc0	@SLUS_212.99#8d273153763a
+661e38	@OVL_01.BIN#7256c1ec8b1f
+661db8	@OVL_01.BIN#ca5a4d135537
+661d88	@OVL_01.BIN#0c7166765e2f
+6621d8	Register %s as one of your Edit officers?
+6621a0	@OVL_02.BIN#7674a6649897
+662158	@OVL_02.BIN#f796316ccc9c
+662110	@OVL_02.BIN#bd81dbd82f5e
+6620c0	@OVL_02.BIN#f446b98636ab
+662088	@OVL_02.BIN#f36842c6288e
+662054	@OVL_02.BIN#6f38aa1c604b
+662008	@OVL_02.BIN#797717a9b045
+# --- one string used for two things: this pointer only ---
+cell:660cb8	Left
+cell:660db0	High
+cell:660df0	High

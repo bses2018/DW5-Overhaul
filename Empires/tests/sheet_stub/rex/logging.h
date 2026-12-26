@@ -1,0 +1,1 @@
+#define REXLOG_INFO(...)

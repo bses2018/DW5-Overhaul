@@ -1,0 +1,63 @@
+What is in this download, by whom, and under which licence. The full texts are in this folder
+or at the place named.
+
+OUR OWN PARTS
+  DW5Launcher.exe, tools\, pipeline\, payload\dinput8.dll, payload\dw5script.dat
+      (c) 2026 the makers of Dynasty Warriors 5 Ultimate Definitive Edition Overhaul
+      MIT (LICENCE.txt in the main folder). Anyone may use, change and pass them on;
+      the copyright line stays with them.
+      payload\dw5script.dat is our own translation of the Japanese dialogue.
+  pipeline\modes\dw6\ and the controller code in dinput8.dll
+      from DW6 Overhaul, MIT (DW6-Overhaul.txt)
+  empires\
+      changes to DW5E-Recomp, GNU General Public License 3.0 (empires\LICENSE.md), with their
+      complete source code. The two files under empires\port\rexglue-sdk\ that come from ReXGlue
+      and Xenia are BSD 3-clause; their notices are in the files.
+
+INSIDE DW5Launcher.exe
+  Dear ImGui 1.93.1       (c) Omar Cornut               MIT             imgui.txt
+
+INSIDE payload\dinput8.dll
+  Dear ImGui 1.93.1       (c) Omar Cornut               MIT             imgui.txt
+  SDL 3.4.22              (c) Sam Lantinga              zlib            SDL3.txt
+  MinHook 1.3.4           (c) Tsuda Kageyu and others   BSD 2-clause    minhook.txt
+  SMAA                    (c) 2013 Jimenez and others   MIT             SMAA.txt
+  An edge filter written after the published method of FXAA 3.11 by Timothy Lottes.
+
+python\   (unchanged, from python.org and pypi.org)
+  Python 3.12.10          PSF License                   python\LICENSE.txt
+  NumPy 2.5.5             BSD 3-clause                  python\Lib\site-packages\numpy-2.5.5.dist-info\licenses
+  SciPy 1.18.1            BSD 3-clause                  python\Lib\site-packages\scipy-1.18.1.dist-info\LICENSE.txt
+  Pillow 13.0.0           MIT-CMU                       python\Lib\site-packages\pillow-13.0.0.dist-info\licenses
+  python-soundfile 0.14.0 BSD 3-clause                  python\Lib\site-packages\soundfile-0.14.0.dist-info\LICENSE
+  cffi 2.1.1              MIT                           python\Lib\site-packages\cffi-2.1.1.dist-info\licenses
+  pycparser 3.12          BSD 3-clause                  python\Lib\site-packages\pycparser-3.12.dist-info\licenses
+  typing_extensions 4.16  PSF License                   python\Lib\site-packages\typing_extensions-4.16.0.dist-info
+  libsndfile 1.2.2        LGPL 2.1 or later             python\Lib\site-packages\_soundfile_data\COPYING
+      A file of its own (libsndfile_x64.dll) that you may exchange. Source: https://github.com/libsndfile/libsndfile
+      and, for this build with FLAC, Ogg, Vorbis, Opus, mpg123 and LAME: https://github.com/bastibe/libsndfile-binaries
+  Removed to save space: their tests, headers and import libraries. Added: sitecustomize.py, python312._pth.
+
+upscaler\   (unchanged, from realesrgan-ncnn-vulkan-20220424-windows.zip,
+             https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0
+             SHA-256 of the zip: abc02804e17982a3be33675e4d471e91ea374e65b70167abc09e31acb412802d)
+  realesrgan-ncnn-vulkan.exe  (c) 2021 Xintao Wang      MIT             upscaler\Real-ESRGAN-ncnn-vulkan.txt
+                              (c) 2019 nihui            MIT             the same file
+    inside it: ncnn           (c) THL A29 Limited       BSD 3-clause    upscaler\ncnn.txt
+               glslang        (c) Khronos and others    BSD and others  upscaler\glslang.txt
+               libwebp        (c) 2010 Google           BSD 3-clause    upscaler\libwebp.txt, libwebp-patents.txt
+               dirent         (c) Toni Ronkko           MIT             upscaler\dirent.txt
+  models\realesrgan-x4plus, models\realesr-animevideov3
+                              (c) 2021 Xintao Wang      BSD 3-clause    upscaler\Real-ESRGAN.txt
+      The model files have no licence text of their own; they were published by the maker with that repository.
+  vcomp140.dll 14.31          (c) Microsoft             distributable code of Visual Studio (OpenMP runtime)
+      On Microsoft's list of files that licensed users of Visual Studio may pass on: https://learn.microsoft.com/visualstudio/releases/2022/redistribution
+  Left out of the zip: the debug runtime vcomp140d.dll, the other models, the sample pictures and the film.
+
+safediscshim\   (unchanged, from https://github.com/RibShark/SafeDiscShim/releases/tag/v0.9.0
+                 SHA-256 of the installer: b4c355ec63047a09c20c286c083fcad1031d47a2c17eac0de12b96d377ec369f)
+  SafeDiscShim 0.9.0      (c) 2024 RibShark             GPL 3.0 or later, with an additional permission     safediscshim\LICENSE.md
+      A program of its own, not part of ours. Its complete source is beside it: SafeDiscShim-0.9.0-source.zip.
+
+NOT IN THIS DOWNLOAD
+  DW5E-Recomp, and anything of the games.

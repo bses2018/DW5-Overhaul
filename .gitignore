@@ -1,0 +1,8 @@
+build/
+__pycache__/
+*.pyc
+*.log
+*.pdb
+*.iso
+*.dds
+tables.json
